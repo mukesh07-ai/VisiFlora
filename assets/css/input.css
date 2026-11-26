@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@source "../../index.html";
+@source "../../terms-and-conditions.html";
+@source "../../privacy-policy.html";
+@source "../../disclaimer.html";
+@source "../../assets/js/main.js";

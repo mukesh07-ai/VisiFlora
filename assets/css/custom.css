@@ -1,0 +1,364 @@
+/* ==========================================================================
+   VisiFlora Design System & Glassmorphism Stylesheet
+   Easily customize colors, glass blur, radii, and motion via :root tokens.
+   ========================================================================== */
+
+:root {
+  /* Brand Palette */
+  --vf-navy: #0f173c;
+  --vf-indigo: #1e2b6b;
+  --vf-indigo-bright: #2e42a6;
+  --vf-cyan: #0ea5e9;
+  --vf-teal: #0d9488;
+  --vf-amber: #f59e0b;
+  --vf-amber-hover: #d97706;
+  --vf-emerald: #10b981;
+
+  /* Neutrals */
+  --vf-ink: #0f172a;
+  --vf-ink-muted: #475569;
+  --vf-bg: #f4f7fc;
+
+  /* Glassmorphism Tokens */
+  --glass-bg: rgba(255, 255, 255, 0.68);
+  --glass-bg-strong: rgba(255, 255, 255, 0.84);
+  --glass-bg-dark: rgba(15, 23, 60, 0.78);
+  --glass-border: rgba(255, 255, 255, 0.72);
+  --glass-border-subtle: rgba(148, 163, 184, 0.24);
+  --glass-border-dark: rgba(255, 255, 255, 0.16);
+  --glass-blur: 18px;
+  --glass-blur-heavy: 24px;
+  --glass-shadow:
+    0 10px 35px -10px rgba(15, 23, 60, 0.12),
+    0 2px 10px -2px rgba(15, 23, 60, 0.05),
+    inset 0 1px 0 rgba(255, 255, 255, 0.85);
+  --glass-shadow-hover:
+    0 20px 48px -12px rgba(30, 43, 107, 0.18),
+    0 4px 16px -4px rgba(14, 165, 233, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95);
+
+  /* Typography & Layout */
+  --vf-font-sans: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --vf-font-display: "Outfit", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --vf-radius-card: 1.5rem;
+  --vf-radius-pill: 9999px;
+}
+
+/* Base & Stability */
+html {
+  scroll-behavior: smooth;
+  scrollbar-gutter: stable;
+  font-family: var(--vf-font-sans);
+  color: var(--vf-ink);
+  background-color: var(--vf-bg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  min-block-size: 100dvb;
+  overflow-x: clip;
+  background-image:
+    radial-gradient(circle at 12% 8%, rgba(14, 165, 233, 0.14) 0%, transparent 42%),
+    radial-gradient(circle at 88% 12%, rgba(99, 102, 241, 0.14) 0%, transparent 40%),
+    radial-gradient(circle at 50% 48%, rgba(16, 185, 129, 0.07) 0%, transparent 50%),
+    radial-gradient(circle at 85% 82%, rgba(245, 158, 11, 0.08) 0%, transparent 40%);
+  background-attachment: fixed;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--vf-font-display);
+  letter-spacing: -0.02em;
+}
+
+/* Accessible Focus Indicators */
+:where(a:any-link, button, summary, [tabindex="0"]):focus-visible {
+  outline: 3px solid var(--vf-cyan);
+  outline-offset: 3px;
+}
+
+/* Visually Hidden Utility (allows focus-within for skip link) */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+.skip-link:focus-visible {
+  position: fixed;
+  inset-block-start: 1rem;
+  inset-inline-start: 1rem;
+  z-index: 100;
+  padding: 0.75rem 1.25rem;
+  border-radius: var(--vf-radius-pill);
+  background: var(--vf-navy);
+  color: #ffffff;
+  font-weight: 700;
+  box-shadow: 0 12px 30px rgba(15, 23, 60, 0.35);
+}
+
+/* ==========================================================================
+   Glassmorphism Surfaces
+   ========================================================================== */
+
+.glass-card {
+  background: var(--glass-bg);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(165%);
+  backdrop-filter: blur(var(--glass-blur)) saturate(165%);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--vf-radius-card);
+  box-shadow: var(--glass-shadow);
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease, background-color 0.28s ease;
+}
+
+.glass-card-strong {
+  background: var(--glass-bg-strong);
+  -webkit-backdrop-filter: blur(var(--glass-blur-heavy)) saturate(175%);
+  backdrop-filter: blur(var(--glass-blur-heavy)) saturate(175%);
+  border: 1px solid rgba(255, 255, 255, 0.88);
+  border-radius: var(--vf-radius-card);
+  box-shadow: var(--glass-shadow);
+}
+
+.glass-card-interactive:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--glass-shadow-hover);
+  background: rgba(255, 255, 255, 0.82);
+}
+
+.glass-dark {
+  background: var(--glass-bg-dark);
+  -webkit-backdrop-filter: blur(var(--glass-blur-heavy)) saturate(170%);
+  backdrop-filter: blur(var(--glass-blur-heavy)) saturate(170%);
+  border: 1px solid var(--glass-border-dark);
+  box-shadow:
+    0 24px 55px -15px rgba(8, 12, 36, 0.55),
+    inset 0 1px 0 rgba(255, 255, 255, 0.16);
+}
+
+.glass-nav {
+  background: rgba(255, 255, 255, 0.78);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  backdrop-filter: blur(20px) saturate(180%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.75);
+  box-shadow: 0 4px 24px -6px rgba(15, 23, 60, 0.08);
+}
+
+.glass-pill {
+  background: rgba(255, 255, 255, 0.74);
+  -webkit-backdrop-filter: blur(12px) saturate(160%);
+  backdrop-filter: blur(12px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  box-shadow: 0 4px 14px -4px rgba(15, 23, 60, 0.08);
+}
+
+/* Primary CTA Button with Glass Sheen */
+.btn-cta {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.625rem;
+  min-block-size: 3rem;
+  padding-inline: 1.75rem;
+  padding-block: 0.875rem;
+  border-radius: var(--vf-radius-pill);
+  font-weight: 700;
+  color: #0f172a;
+  background: linear-gradient(135deg, #fcd34d 0%, #f59e0b 100%);
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  box-shadow:
+    0 12px 26px -8px rgba(245, 158, 11, 0.55),
+    inset 0 1px 0 rgba(255, 255, 255, 0.85);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.btn-cta:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.03);
+  box-shadow:
+    0 16px 32px -8px rgba(245, 158, 11, 0.65),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+.btn-cta:active {
+  transform: translateY(0);
+}
+
+/* Decorative Ambient Orbs */
+.ambient-orb {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(60px);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* ==========================================================================
+   Native <dialog> Modals (Legal Docs & Light-Dismiss)
+   ========================================================================== */
+
+dialog.glass-dialog {
+  margin: auto;
+  max-inline-size: min(46rem, calc(100dvw - 2rem));
+  max-block-size: min(86dvh, 48rem);
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  border-radius: 1.5rem;
+  background: rgba(255, 255, 255, 0.92);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+  backdrop-filter: blur(24px) saturate(180%);
+  box-shadow: 0 32px 70px -15px rgba(15, 23, 60, 0.35);
+  color: var(--vf-ink);
+  overflow: hidden;
+}
+
+dialog.glass-dialog[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+/* MANDATORY per modern-web-guidance: prevent page scroll under modal dialog */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  background: rgba(15, 23, 60, 0.56);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  dialog.glass-dialog {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+    transition:
+      opacity 0.22s ease-out,
+      transform 0.22s ease-out,
+      display 0.22s allow-discrete,
+      overlay 0.22s allow-discrete;
+  }
+
+  dialog.glass-dialog[open] {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+
+  @starting-style {
+    dialog.glass-dialog[open] {
+      opacity: 0;
+      transform: translateY(12px) scale(0.98);
+    }
+  }
+}
+
+/* ==========================================================================
+   Native Popover Mobile Navigation Drawer
+   ========================================================================== */
+
+#mobile-nav-drawer {
+  position: fixed;
+  inset: 0 0 0 auto;
+  margin: 0;
+  inline-size: min(21rem, 86dvw);
+  block-size: 100dvb;
+  padding: 1.5rem;
+  border: 0;
+  border-inline-start: 1px solid rgba(255, 255, 255, 0.8);
+  background: rgba(255, 255, 255, 0.92);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+  backdrop-filter: blur(24px) saturate(180%);
+  box-shadow: -16px 0 40px rgba(15, 23, 60, 0.16);
+  overscroll-behavior: contain;
+}
+
+#mobile-nav-drawer:is(:popover-open, .\:popover-open) {
+  display: flex;
+  flex-direction: column;
+}
+
+@supports not selector(:popover-open) {
+  [popover]:not(.\:popover-open) {
+    display: none;
+  }
+}
+
+/* ==========================================================================
+   Native <details> FAQ Accordion
+   ========================================================================== */
+
+.faq-item {
+  transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.faq-item summary {
+  list-style: none;
+  cursor: pointer;
+  min-block-size: 3.5rem;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-chevron {
+  transition: transform 0.24s ease;
+}
+
+.faq-item[open] .faq-chevron {
+  transform: rotate(180deg);
+}
+
+/* ==========================================================================
+   Scroll-Driven Reveal Animations + Fallback
+   ========================================================================== */
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports ((animation-timeline: view()) and (animation-range: entry)) {
+    @keyframes vf-reveal {
+      from {
+        opacity: 0.15;
+        transform: translateY(22px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .reveal-on-scroll {
+      animation: vf-reveal auto linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 35%;
+    }
+  }
+}
+
+/* Off-screen rendering performance for long below-the-fold sections */
+.cv-section {
+  content-visibility: auto;
+  contain-intrinsic-block-size: auto 620px;
+}
+
+/* Coarse pointer touch targets */
+@media (pointer: coarse) {
+  nav a,
+  footer a,
+  .faq-item summary,
+  button {
+    min-block-size: 44px;
+  }
+}

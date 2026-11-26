@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://eng-visi-flora.com/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://eng-visi-flora.com/assets/images/visiflora-hero.jpg</image:loc>
+      <image:title>VisiFlora 22-in-1 Eye Wellness and Gut-Eye Connection Supplement</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://eng-visi-flora.com/assets/images/visiflora-6-bottles.jpg</image:loc>
+      <image:title>VisiFlora Ultimate 6 Bottle Package</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://eng-visi-flora.com/terms-and-conditions.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://eng-visi-flora.com/privacy-policy.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://eng-visi-flora.com/disclaimer.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+</urlset>
