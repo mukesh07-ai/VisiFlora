@@ -362,3 +362,83 @@ dialog::backdrop {
     min-block-size: 44px;
   }
 }
+
+/* ==========================================================================
+   Responsive Accessible Package Comparison Table (Bing Snippet Optimized)
+   ========================================================================== */
+
+.table-wrapper {
+  overflow: auto;
+  max-inline-size: 100%;
+  container-type: inline-size;
+  border-radius: 1.25rem;
+}
+
+.vf-compare-table {
+  inline-size: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  text-align: start;
+  --label-2: "Supply";
+  --label-3: "Price Per Bottle";
+  --label-4: "Total Price";
+  --label-5: "US Shipping";
+  --label-6: "Free Bonus Guides";
+  --label-7: "Total Savings";
+}
+
+.vf-compare-table thead {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 1;
+}
+
+.vf-compare-table tbody th {
+  position: sticky;
+  inset-inline-start: 0;
+  z-index: 1;
+}
+
+@container (width < 600px) {
+  .vf-compare-table,
+  .vf-compare-table thead,
+  .vf-compare-table tbody,
+  .vf-compare-table tr,
+  .vf-compare-table th,
+  .vf-compare-table td {
+    display: block;
+  }
+
+  .vf-compare-table thead {
+    display: none;
+  }
+
+  .vf-compare-table tr {
+    margin-block-end: 1rem;
+    border: 1px solid rgba(148, 163, 184, 0.28);
+    border-radius: 1rem;
+    background: rgba(255, 255, 255, 0.72);
+    overflow: hidden;
+  }
+
+  .vf-compare-table tbody th {
+    position: sticky;
+    inset-block-start: 0;
+    z-index: 2;
+    background: rgba(30, 43, 107, 0.08);
+  }
+
+  .vf-compare-table td {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    border-top: 1px solid rgba(148, 163, 184, 0.16);
+  }
+
+  .vf-compare-table td:nth-child(2)::before { content: var(--label-2) ": "; font-weight: 700; color: #334155; }
+  .vf-compare-table td:nth-child(3)::before { content: var(--label-3) ": "; font-weight: 700; color: #334155; }
+  .vf-compare-table td:nth-child(4)::before { content: var(--label-4) ": "; font-weight: 700; color: #334155; }
+  .vf-compare-table td:nth-child(5)::before { content: var(--label-5) ": "; font-weight: 700; color: #334155; }
+  .vf-compare-table td:nth-child(6)::before { content: var(--label-6) ": "; font-weight: 700; color: #334155; }
+  .vf-compare-table td:nth-child(7)::before { content: var(--label-7) ": "; font-weight: 700; color: #334155; }
+}

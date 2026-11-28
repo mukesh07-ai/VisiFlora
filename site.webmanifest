@@ -1,0 +1,21 @@
+{
+  "name": "VisiFlora™ — Daily Support for Healthy Vision",
+  "short_name": "VisiFlora™",
+  "description": "22-in-1 vision support dietary supplement built around the gut-eye connection.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f7fc",
+  "theme_color": "#0f173c",
+  "icons": [
+    {
+      "src": "assets/images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

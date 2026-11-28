@@ -3,33 +3,50 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://eng-visi-flora.com/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://eng-visi-flora.com/assets/images/visiflora-hero.jpg</image:loc>
+      <image:loc>https://eng-visi-flora.com/assets/images/visiflora-hero-800w.jpg</image:loc>
       <image:title>VisiFlora 22-in-1 Eye Wellness and Gut-Eye Connection Supplement</image:title>
+      <image:caption>VisiFlora daily capsule bottle surrounded by saffron, ginkgo biloba, bilberries, citrus, and gut-eye flora support.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://eng-visi-flora.com/assets/images/visiflora-6-bottles.jpg</image:loc>
-      <image:title>VisiFlora Ultimate 6 Bottle Package</image:title>
+      <image:loc>https://eng-visi-flora.com/assets/images/visiflora-2-bottles-800w.jpg</image:loc>
+      <image:title>VisiFlora Starter 2-Bottle Package</image:title>
+      <image:caption>VisiFlora Starter 2-bottle 60-day supply at $79 per bottle ($158 total).</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://eng-visi-flora.com/assets/images/visiflora-3-bottles-800w.jpg</image:loc>
+      <image:title>VisiFlora Advanced 3-Bottle Most Popular Package</image:title>
+      <image:caption>VisiFlora Advanced 3-bottle supply at $59 per bottle ($177 total) with free US shipping and 3 free eBooks.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://eng-visi-flora.com/assets/images/visiflora-6-bottles-800w.jpg</image:loc>
+      <image:title>VisiFlora Ultimate 6-Bottle Best Value Package</image:title>
+      <image:caption>VisiFlora Ultimate 6-bottle supply at $49 per bottle ($294 total) with free US shipping and 3 free eBooks.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://eng-visi-flora.com/assets/images/guarantee-seal-800w.jpg</image:loc>
+      <image:title>VisiFlora 100% Satisfaction 60-Day Money-Back Guarantee</image:title>
+      <image:caption>Official 60-day money-back satisfaction guarantee badge for VisiFlora orders.</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://eng-visi-flora.com/terms-and-conditions.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://eng-visi-flora.com/privacy-policy.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://eng-visi-flora.com/disclaimer.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
