@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 760" width="800" height="760" role="img" aria-label="Inside-Out Vision Support diagram showing the gut-eye nutrient absorption axis nourishing the retina and macula">
+  <defs>
+    <linearGradient id="bgCard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f173c"/>
+      <stop offset="52%" stop-color="#192a6b"/>
+      <stop offset="100%" stop-color="#0b3b4e"/>
+    </linearGradient>
+    <radialGradient id="eyeAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#0ea5e9" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gutAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.45"/>
+      <stop offset="60%" stop-color="#14b8a6" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="axisBeam" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="capGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="50%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+    <linearGradient id="capTeal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6ee7b7"/>
+      <stop offset="55%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+    <linearGradient id="glassBox" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.05"/>
+    </linearGradient>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Rich Backdrop -->
+  <rect width="800" height="760" rx="36" fill="url(#bgCard)"/>
+  <circle cx="400" cy="215" r="220" fill="url(#eyeAura)"/>
+  <circle cx="400" cy="560" r="210" fill="url(#gutAura)"/>
+
+  <!-- Subtle Geometric Grid Overlay -->
+  <g stroke="#ffffff" stroke-opacity="0.05" stroke-width="1">
+    <line x1="80" y1="120" x2="720" y2="120"/>
+    <line x1="80" y1="280" x2="720" y2="280"/>
+    <line x1="80" y1="440" x2="720" y2="440"/>
+    <line x1="80" y1="600" x2="720" y2="600"/>
+    <line x1="200" y1="60" x2="200" y2="700"/>
+    <line x1="400" y1="60" x2="400" y2="700"/>
+    <line x1="600" y1="60" x2="600" y2="700"/>
+  </g>
+
+  <!-- Connecting Nutrient Flow Beam (Gut -> Capsule -> Retina) -->
+  <path d="M400 545 C365 470 435 410 400 285" fill="none" stroke="url(#axisBeam)" stroke-width="6" stroke-linecap="round" opacity="0.85" filter="url(#softGlow)"/>
+  <path d="M400 545 C435 470 365 410 400 285" fill="none" stroke="#bae6fd" stroke-width="2.5" stroke-dasharray="6 10" stroke-linecap="round" opacity="0.8"/>
+
+  <!-- Floating Nutrient Particles Rising Upward -->
+  <g filter="url(#softGlow)">
+    <circle cx="386" cy="495" r="7" fill="#34d399"/>
+    <circle cx="416" cy="455" r="5" fill="#38bdf8"/>
+    <circle cx="384" cy="410" r="6" fill="#fbbf24"/>
+    <circle cx="418" cy="365" r="7" fill="#a78bfa"/>
+    <circle cx="392" cy="325" r="5" fill="#38bdf8"/>
+  </g>
+
+  <!-- TOP NODE: Luminous Retina & Macula Shield -->
+  <g transform="translate(400, 195)">
+    <!-- Protective Glass Halo Rings -->
+    <circle cx="0" cy="0" r="126" fill="url(#glassBox)" stroke="#7dd3fc" stroke-opacity="0.35" stroke-width="2"/>
+    <circle cx="0" cy="0" r="102" fill="none" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="1.5" stroke-dasharray="8 6"/>
+
+    <!-- Eye Almond Contour -->
+    <path d="M-135 0 Q0 -96 135 0 Q0 96 -135 0 Z" fill="#0c1a47" fill-opacity="0.85" stroke="#e0f2fe" stroke-width="4.5"/>
+    <!-- Iris -->
+    <circle cx="0" cy="0" r="56" fill="#0284c7" stroke="#bae6fd" stroke-width="3"/>
+    <circle cx="0" cy="0" r="40" fill="#0ea5e9" stroke="#e0f2fe" stroke-opacity="0.5" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <!-- Macular Golden Carotenoid Filter Ring -->
+    <circle cx="0" cy="0" r="28" fill="none" stroke="#fbbf24" stroke-width="3" stroke-opacity="0.9"/>
+    <!-- Pupil & Specular Highlight -->
+    <circle cx="0" cy="0" r="18" fill="#090f2b"/>
+    <circle cx="10" cy="-10" r="6" fill="#ffffff" opacity="0.95"/>
+    <circle cx="-8" cy="8" r="2.8" fill="#7dd3fc" opacity="0.8"/>
+
+    <!-- Blue Light Deflection Rays on Left -->
+    <g stroke="#60a5fa" stroke-width="2.5" stroke-linecap="round" opacity="0.8">
+      <line x1="-180" y1="-34" x2="-132" y2="-16"/>
+      <line x1="-186" y1="0" x2="-142" y2="0"/>
+      <line x1="-180" y1="34" x2="-132" y2="16"/>
+    </g>
+    <!-- Shield Pill Label -->
+    <rect x="-118" y="-152" width="236" height="32" rx="16" fill="#ffffff" fill-opacity="0.14" stroke="#bae6fd" stroke-opacity="0.4"/>
+    <text x="0" y="-131" fill="#e0f2fe" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" letter-spacing="1.8" text-anchor="middle">RETINA &amp; MACULA DEFENSE</text>
+  </g>
+
+  <!-- MIDDLE NODE: Glassmorphic Daily Capsule Core -->
+  <g transform="translate(400, 398)">
+    <rect x="-165" y="-44" width="330" height="88" rx="44" fill="url(#glassBox)" stroke="#ffffff" stroke-opacity="0.4" stroke-width="1.5"/>
+    <!-- Stylized Two-Tone Capsule -->
+    <g transform="translate(-86, 0) rotate(-18)">
+      <rect x="-44" y="-17" width="46" height="34" rx="17" fill="url(#capTeal)"/>
+      <rect x="-2" y="-17" width="46" height="34" rx="17" fill="url(#capGold)"/>
+      <rect x="-40" y="-11" width="76" height="7" rx="3.5" fill="#ffffff" opacity="0.35"/>
+    </g>
+    <text x="48" y="-5" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="800" text-anchor="middle">22-in-1 Daily Capsule</text>
+    <text x="48" y="17" fill="#bae6fd" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="600" text-anchor="middle">Carotenoids + Botanicals + Flora</text>
+  </g>
+
+  <!-- BOTTOM NODE: Gut-Eye Axis & Botanical Absorption -->
+  <g transform="translate(400, 592)">
+    <rect x="-275" y="-76" width="550" height="152" rx="28" fill="url(#glassBox)" stroke="#6ee7b7" stroke-opacity="0.4" stroke-width="1.5"/>
+
+    <!-- Left Botanical Card: Saffron & Bilberry -->
+    <g transform="translate(-172, 0)">
+      <circle cx="0" cy="-12" r="34" fill="#a855f7" fill-opacity="0.22" stroke="#d8b4fe" stroke-opacity="0.5"/>
+      <!-- Saffron Flower Petals -->
+      <path d="M0 -34 C10 -22 10 -6 0 2 C-10 -6 -10 -22 0 -34 Z" fill="#c084fc"/>
+      <path d="M0 -12 C16 -24 26 -14 14 2 C4 6 -2 -2 0 -12 Z" fill="#a855f7"/>
+      <path d="M0 -12 C-16 -24 -26 -14 -14 2 C-4 6 2 -2 0 -12 Z" fill="#a855f7"/>
+      <line x1="0" y1="-8" x2="-4" y2="-28" stroke="#fb923c" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="0" y1="-8" x2="4" y2="-28" stroke="#fb923c" stroke-width="2.5" stroke-linecap="round"/>
+      <text x="0" y="42" fill="#f1f5f9" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" text-anchor="middle">Saffron &amp; Bilberry</text>
+    </g>
+
+    <!-- Center Gut-Flora Core -->
+    <g transform="translate(0, 0)">
+      <circle cx="0" cy="-12" r="38" fill="#10b981" fill-opacity="0.22" stroke="#6ee7b7" stroke-opacity="0.65" stroke-width="2"/>
+      <circle cx="-12" cy="-20" r="8" fill="#34d399"/>
+      <circle cx="14" cy="-18" r="7" fill="#38bdf8"/>
+      <circle cx="-4" cy="2" r="9" fill="#fbbf24"/>
+      <circle cx="15" cy="2" r="5" fill="#f472b6"/>
+      <circle cx="-18" cy="-2" r="5" fill="#6ee7b7"/>
+      <text x="0" y="42" fill="#6ee7b7" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="800" text-anchor="middle">Gut-Eye Absorption</text>
+    </g>
+
+    <!-- Right Botanical Card: Lutein & Ginkgo -->
+    <g transform="translate(172, 0)">
+      <circle cx="0" cy="-12" r="34" fill="#f59e0b" fill-opacity="0.2" stroke="#fde68a" stroke-opacity="0.5"/>
+      <!-- Ginkgo Leaf Silhouette -->
+      <path d="M0 10 L0 -6 M0 -6 C-24 -12 -26 -32 -4 -30 L0 -20 L4 -30 C26 -32 24 -12 0 -6 Z" fill="#fbbf24" stroke="#fef3c7" stroke-width="1.5"/>
+      <text x="0" y="42" fill="#f1f5f9" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" text-anchor="middle">Lutein &amp; Ginkgo</text>
+    </g>
+  </g>
+</svg>

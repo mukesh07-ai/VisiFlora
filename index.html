@@ -286,6 +286,7 @@
   </script>
 </head>
 <body class="antialiased text-slate-900">
+  <div id="scroll-progress" aria-hidden="true"></div>
   <a href="#main-heading" class="skip-link visually-hidden">Skip to main content</a>
 
   <!-- Sticky Glassmorphic Navigation -->
@@ -365,25 +366,25 @@
     <!-- ================================================================
          1. HERO SECTION
          ================================================================ -->
-    <section class="relative overflow-x-clip py-10 sm:py-14 lg:py-20">
-      <div class="ambient-orb -left-24 top-8 h-72 w-72 bg-sky-300/35" aria-hidden="true"></div>
-      <div class="ambient-orb -right-24 bottom-4 h-80 w-80 bg-indigo-400/25" aria-hidden="true"></div>
+    <section class="relative overflow-x-clip py-5 sm:py-7 lg:py-9">
+      <div class="ambient-orb -left-24 top-6 h-72 w-72 bg-sky-400/35" aria-hidden="true"></div>
+      <div class="ambient-orb -right-24 bottom-2 h-80 w-80 bg-indigo-500/25" aria-hidden="true"></div>
 
       <div class="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div class="glass-card-strong p-6 sm:p-10 lg:p-14">
-          <div class="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
+        <div class="glass-card-strong p-5 sm:p-8 lg:p-10">
+          <div class="grid items-center gap-7 lg:grid-cols-12 lg:gap-10">
             <!-- Hero Copy -->
             <div class="lg:col-span-7">
-              <div class="inline-flex flex-wrap items-center gap-2 rounded-full bg-indigo-950/5 px-3.5 py-1.5 text-xs font-bold uppercase tracking-wider text-indigo-900 ring-1 ring-indigo-900/10">
+              <div class="inline-flex flex-wrap items-center gap-2 rounded-full bg-gradient-to-r from-indigo-950/10 to-sky-500/15 px-3.5 py-1.5 text-xs font-bold uppercase tracking-wider text-indigo-950 ring-1 ring-indigo-900/15">
                 <span class="inline-block h-2 w-2 rounded-full bg-emerald-500"></span>
                 22-in-1 Gut-Eye Connection Formula
               </div>
 
-              <h1 id="main-heading" tabindex="-1" class="mt-5 text-3xl font-extrabold leading-tight text-indigo-950 sm:text-5xl lg:text-[3.25rem] lg:leading-[1.12]">
+              <h1 id="main-heading" tabindex="-1" class="mt-4 text-3xl font-extrabold leading-tight text-indigo-950 sm:text-5xl lg:text-[3.1rem] lg:leading-[1.1]">
                 VisiFlora™ – Daily Support for Healthy Vision
               </h1>
 
-              <div class="mt-6 space-y-4 text-base leading-relaxed text-slate-700 sm:text-lg">
+              <div class="mt-4 space-y-3 text-base leading-relaxed text-slate-700 sm:text-[1.0625rem]">
                 <p>
                   VisiFlora is a popular vision support supplement thanks to its unique combination of eye-health nutrients and gut-health support ingredients and additional botanicals like saffron, bilberry, and astaxanthin.
                 </p>
@@ -395,7 +396,7 @@
                 </p>
               </div>
 
-              <div class="mt-8 flex flex-wrap items-center gap-4">
+              <div class="mt-6 flex flex-wrap items-center gap-3.5">
                 <a href="https://getvisiflora.com/welcome/?hopId=29762c75-be9d-42d8-9aab-0bbd2ebe45f7&extclid=0608"
                    data-checkout-link
                    class="btn-cta text-base sm:text-lg">
@@ -409,7 +410,7 @@
                 </a>
               </div>
 
-              <div class="mt-7 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs font-semibold text-slate-600 sm:text-sm">
+              <div class="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs font-semibold text-slate-700 sm:text-sm">
                 <span class="inline-flex items-center gap-1.5">
                   <svg aria-hidden="true" class="h-4 w-4 text-emerald-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
                   60-Day Money-Back Guarantee
@@ -427,8 +428,8 @@
 
             <!-- Hero Visual Showcase -->
             <div class="lg:col-span-5">
-              <div class="relative mx-auto max-w-md">
-                <div class="glass-card overflow-hidden p-3 sm:p-4">
+              <div class="relative mx-auto max-w-md hero-float">
+                <div class="glass-card overflow-hidden p-3">
                   <picture>
                     <source type="image/webp"
                             srcset="assets/images/visiflora-hero-480w.webp 480w, assets/images/visiflora-hero-800w.webp 800w"
@@ -445,7 +446,7 @@
                 </div>
 
                 <!-- Floating Glass Metric Badge -->
-                <div class="glass-card-strong absolute -bottom-4 left-4 right-4 flex items-center justify-between gap-3 px-4 py-3 sm:left-6 sm:right-6">
+                <div class="glass-card-strong absolute -bottom-3 left-4 right-4 flex items-center justify-between gap-3 px-4 py-2.5 sm:left-6 sm:right-6">
                   <div>
                     <p class="text-xs font-bold uppercase tracking-wider text-sky-700">Today's Best Offer</p>
                     <p class="text-sm font-extrabold text-indigo-950 sm:text-base">As Low As $49 / Bottle</p>
@@ -457,6 +458,26 @@
               </div>
             </div>
           </div>
+
+          <!-- Integrated Quick-Highlight Glass Ribbon -->
+          <div class="mt-8 grid grid-cols-2 gap-3 border-t border-slate-200/70 pt-5 sm:grid-cols-4">
+            <div class="rounded-2xl bg-white/60 px-4 py-3 text-center ring-1 ring-white">
+              <p class="font-display text-lg font-extrabold text-indigo-950 sm:text-xl">22-in-1</p>
+              <p class="text-xs font-semibold text-slate-600">Targeted Vision Blend</p>
+            </div>
+            <div class="rounded-2xl bg-white/60 px-4 py-3 text-center ring-1 ring-white">
+              <p class="font-display text-lg font-extrabold text-sky-700 sm:text-xl">Gut-Eye</p>
+              <p class="text-xs font-semibold text-slate-600">Inside-Out Absorption</p>
+            </div>
+            <div class="rounded-2xl bg-white/60 px-4 py-3 text-center ring-1 ring-white">
+              <p class="font-display text-lg font-extrabold text-emerald-700 sm:text-xl">60 Days</p>
+              <p class="text-xs font-semibold text-slate-600">Money-Back Guarantee</p>
+            </div>
+            <div class="rounded-2xl bg-white/60 px-4 py-3 text-center ring-1 ring-white">
+              <p class="font-display text-lg font-extrabold text-amber-700 sm:text-xl">Up to $434</p>
+              <p class="text-xs font-semibold text-slate-600">Bundle Savings Today</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -464,13 +485,13 @@
     <!-- ================================================================
          2. WHY CHOOSE VISIFLORA? (4 TRUST PILLARS)
          ================================================================ -->
-    <section class="cv-section py-10 sm:py-14" aria-labelledby="why-choose-heading">
+    <section class="cv-section py-5 sm:py-7" aria-labelledby="why-choose-heading">
       <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div class="text-center">
-          <h2 id="why-choose-heading" class="text-2xl font-extrabold text-indigo-950 sm:text-4xl">Why Choose VisiFlora?</h2>
+          <h2 id="why-choose-heading" class="text-2xl font-extrabold text-indigo-950 sm:text-3xl">Why Choose VisiFlora?</h2>
         </div>
 
-        <div class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           <article class="glass-card glass-card-interactive reveal-on-scroll p-6 text-center">
             <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-emerald-500/15 text-emerald-700 ring-1 ring-emerald-500/25">
               <svg aria-hidden="true" class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
@@ -517,14 +538,14 @@
     <!-- ================================================================
          3. VISIFLORA CUSTOMER EXPERIENCES
          ================================================================ -->
-    <section class="cv-section py-12 sm:py-16" aria-labelledby="reviews-heading">
+    <section class="cv-section py-5 sm:py-7" aria-labelledby="reviews-heading">
       <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div class="mx-auto max-w-2xl text-center">
           <span class="glass-pill inline-block rounded-full px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-indigo-800">Verified User Stories</span>
-          <h2 id="reviews-heading" class="mt-3 text-3xl font-extrabold text-indigo-950 sm:text-4xl">VisiFlora Customer Experiences</h2>
+          <h2 id="reviews-heading" class="mt-2.5 text-2xl font-extrabold text-indigo-950 sm:text-4xl">VisiFlora Customer Experiences</h2>
         </div>
 
-        <div class="mt-10 grid gap-6 lg:grid-cols-3">
+        <div class="mt-6 grid gap-5 lg:grid-cols-3">
           <!-- Review 1 -->
           <article class="glass-card glass-card-interactive reveal-on-scroll flex flex-col justify-between p-6 sm:p-7">
             <div>
@@ -603,18 +624,39 @@
     <!-- ================================================================
          4. WHAT IS VISIFLORA? & HOW DOES VISIFLORA WORK?
          ================================================================ -->
-    <section class="cv-section py-12 sm:py-16" aria-labelledby="what-is-heading">
-      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-10">
-        <!-- What Is VisiFlora? -->
-        <div class="glass-card-strong reveal-on-scroll p-7 sm:p-10 lg:p-12">
-          <div class="grid gap-8 lg:grid-cols-12 lg:items-center">
-            <div class="lg:col-span-5">
-              <span class="glass-pill inline-block rounded-full px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-sky-800">Inside-Out Vision Support</span>
-              <h2 id="what-is-heading" class="mt-3 text-3xl font-extrabold text-indigo-950 sm:text-4xl">What Is VisiFlora?</h2>
-              <p class="mt-4 text-sm font-medium text-slate-600">
-                Comprehensive daily nutrition engineered for retinal defense, visual clarity, and modern screen endurance.
-              </p>
+    <section class="cv-section py-5 sm:py-7" aria-labelledby="what-is-heading">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-6">
+        <!-- What Is VisiFlora? (With Relevant Inside-Out Vision Support Visual) -->
+        <div class="glass-card-strong reveal-on-scroll p-6 sm:p-8 lg:p-10">
+          <div class="grid gap-7 lg:grid-cols-12 lg:items-center">
+            <div class="lg:col-span-5 space-y-4">
+              <div>
+                <span class="glass-pill inline-block rounded-full px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-sky-800">Inside-Out Vision Support</span>
+                <h2 id="what-is-heading" class="mt-2.5 text-3xl font-extrabold text-indigo-950 sm:text-4xl">What Is VisiFlora?</h2>
+              </div>
+
+              <div class="glass-card overflow-hidden p-2.5">
+                <img src="assets/images/visiflora-inside-out.svg"
+                     alt="Inside-Out Vision Support illustration showing the gut-eye nutrient absorption axis, saffron, bilberry, ginkgo, and retinal defense"
+                     width="800"
+                     height="760"
+                     loading="lazy"
+                     class="w-full rounded-2xl object-cover shadow-md">
+              </div>
+
+              <!-- Interactive Pillar Explorer -->
+              <div class="rounded-2xl bg-indigo-950/[0.04] p-3.5 ring-1 ring-indigo-950/10">
+                <div class="flex flex-wrap gap-1.5" role="group" aria-label="Explore Inside-Out Vision Support pillars">
+                  <button type="button" data-vision-pillar="retinal" aria-pressed="true" class="rounded-full bg-indigo-950 px-3 py-1.5 text-xs font-bold text-white shadow-md transition">Retinal Nutrition</button>
+                  <button type="button" data-vision-pillar="gut" aria-pressed="false" class="rounded-full bg-white/80 px-3 py-1.5 text-xs font-bold text-indigo-950 transition hover:bg-white">Gut-Eye Axis</button>
+                  <button type="button" data-vision-pillar="bluelight" aria-pressed="false" class="rounded-full bg-white/80 px-3 py-1.5 text-xs font-bold text-indigo-950 transition hover:bg-white">Blue-Light Shield</button>
+                </div>
+                <p id="vision-pillar-note" class="mt-2.5 text-xs font-medium leading-relaxed text-slate-700 sm:text-sm">
+                  Targeted carotenoids (Lutein &amp; Zeaxanthin) concentrate in the retina and macula to support clarity and long-term ocular health.
+                </p>
+              </div>
             </div>
+
             <div class="space-y-4 text-base leading-relaxed text-slate-700 lg:col-span-7">
               <p>VisiFlora is a natural vision health supplement in the form of a capsule. Made with a powerful blend of natural ingredients, it helps support healthy vision, reduce the effects of oxidative stress, and promote long-term eye wellness.</p>
               <p>What makes VisiFlora different? Its carefully selected combination of vitamins, antioxidants, and plant-based nutrients works synergistically to support retinal health, improve visual clarity, and help defend your eyes against age-related decline. Each ingredient is chosen for its ability to provide targeted nutritional support where your eyes need it most.</p>
@@ -624,36 +666,56 @@
           </div>
         </div>
 
-        <!-- How Does VisiFlora Work? -->
-        <div class="glass-card reveal-on-scroll p-7 sm:p-10 lg:p-12">
-          <div class="max-w-3xl">
-            <span class="glass-pill inline-block rounded-full px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-indigo-800">Multi-Action Cellular Approach</span>
-            <h2 class="mt-3 text-3xl font-extrabold text-indigo-950 sm:text-4xl">How Does VisiFlora Work?</h2>
-          </div>
-
-          <div class="mt-8 grid gap-6 md:grid-cols-2">
-            <div class="rounded-2xl bg-white/60 p-6 ring-1 ring-white/80">
-              <h3 class="text-lg font-bold text-indigo-950">1. Cellular Nourishment &amp; Defense</h3>
-              <p class="mt-2 text-sm leading-relaxed text-slate-700 sm:text-base">VisiFlora provides nutrients that the body can use as part of normal biological functions. Instead of just masking common eye problems, it nourishes and protects your eyes at the cellular level with an advanced formula. Each capsule contains a specialized blend of nutrients essential for eye health. These ingredients target factors that can impact eye health over time, such as oxidative stress, environmental damage, and age-related changes.</p>
+        <!-- How Does VisiFlora Work? (Interactive 4-Step Mechanism) -->
+        <div class="glass-card reveal-on-scroll p-6 sm:p-8 lg:p-10">
+          <div class="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+            <div>
+              <span class="glass-pill inline-block rounded-full px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-indigo-800">Multi-Action Cellular Approach</span>
+              <h2 class="mt-2.5 text-3xl font-extrabold text-indigo-950 sm:text-4xl">How Does VisiFlora Work?</h2>
             </div>
-
-            <div class="rounded-2xl bg-white/60 p-6 ring-1 ring-white/80">
-              <h3 class="text-lg font-bold text-indigo-950">2. Retinal &amp; Macular Protection</h3>
-              <p class="mt-2 text-sm leading-relaxed text-slate-700 sm:text-base">Once absorbed into the body, VisiFlora's effective ingredients support the retina, macula, and other vital parts of the eye responsible for clear and comfortable vision. It contains a unique blend of antioxidants, vitamins, minerals and plant-based compounds. This combination protects the delicate eye tissues from damage caused by free radicals and improves vision.</p>
-            </div>
-
-            <div class="rounded-2xl bg-white/60 p-6 ring-1 ring-white/80">
-              <h3 class="text-lg font-bold text-indigo-950">3. Micro-Circulation &amp; Oxygen Delivery</h3>
-              <p class="mt-2 text-sm leading-relaxed text-slate-700 sm:text-base">The formula also improves blood circulation to the eyes, ensuring that oxygen and nutrients reach the areas where they are needed most. This improved nutrition can help reduce eye fatigue, improve viewing comfort, and maintain eye health during everyday activities (such as prolonged screen use).</p>
-            </div>
-
-            <div class="rounded-2xl bg-white/60 p-6 ring-1 ring-white/80">
-              <h3 class="text-lg font-bold text-indigo-950">4. Synergistic Multi-Action Blend</h3>
-              <p class="mt-2 text-sm leading-relaxed text-slate-700 sm:text-base">The speciality of VisiFlora is its multi-action formula, which takes care of eye health in many ways simultaneously. Instead of relying on a single ingredient, it combines proven nutrients like lutein, zeaxanthin, bilberry extract, and essential vitamins. Together, these ingredients help maintain long-term eye health and clear vision.</p>
+            <div class="inline-flex flex-wrap gap-1.5 rounded-full bg-white/75 p-1.5 ring-1 ring-white" role="group" aria-label="Spotlight action step">
+              <button type="button" data-step-trigger="1" aria-pressed="true" class="rounded-full bg-indigo-950 px-3.5 py-1.5 text-xs font-bold text-white shadow-md transition">Step 1</button>
+              <button type="button" data-step-trigger="2" aria-pressed="false" class="rounded-full px-3.5 py-1.5 text-xs font-bold text-slate-700 transition hover:bg-white">Step 2</button>
+              <button type="button" data-step-trigger="3" aria-pressed="false" class="rounded-full px-3.5 py-1.5 text-xs font-bold text-slate-700 transition hover:bg-white">Step 3</button>
+              <button type="button" data-step-trigger="4" aria-pressed="false" class="rounded-full px-3.5 py-1.5 text-xs font-bold text-slate-700 transition hover:bg-white">Step 4</button>
             </div>
           </div>
 
-          <div class="mt-6 space-y-4 rounded-2xl bg-indigo-950/[0.04] p-6 text-sm leading-relaxed text-slate-700 sm:text-base">
+          <div class="mt-6 grid gap-4 md:grid-cols-2">
+            <div data-step-card="1" class="glass-card-interactive step-card-active cursor-pointer rounded-2xl bg-white/70 p-5 ring-1 ring-white/80">
+              <div class="flex items-center gap-3">
+                <span class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-sky-500/15 text-xs font-extrabold text-sky-700">01</span>
+                <h3 class="text-lg font-bold text-indigo-950">1. Cellular Nourishment &amp; Defense</h3>
+              </div>
+              <p class="mt-2.5 text-sm leading-relaxed text-slate-700 sm:text-base">VisiFlora provides nutrients that the body can use as part of normal biological functions. Instead of just masking common eye problems, it nourishes and protects your eyes at the cellular level with an advanced formula. Each capsule contains a specialized blend of nutrients essential for eye health. These ingredients target factors that can impact eye health over time, such as oxidative stress, environmental damage, and age-related changes.</p>
+            </div>
+
+            <div data-step-card="2" class="glass-card-interactive cursor-pointer rounded-2xl bg-white/70 p-5 ring-1 ring-white/80">
+              <div class="flex items-center gap-3">
+                <span class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-indigo-500/15 text-xs font-extrabold text-indigo-700">02</span>
+                <h3 class="text-lg font-bold text-indigo-950">2. Retinal &amp; Macular Protection</h3>
+              </div>
+              <p class="mt-2.5 text-sm leading-relaxed text-slate-700 sm:text-base">Once absorbed into the body, VisiFlora's effective ingredients support the retina, macula, and other vital parts of the eye responsible for clear and comfortable vision. It contains a unique blend of antioxidants, vitamins, minerals and plant-based compounds. This combination protects the delicate eye tissues from damage caused by free radicals and improves vision.</p>
+            </div>
+
+            <div data-step-card="3" class="glass-card-interactive cursor-pointer rounded-2xl bg-white/70 p-5 ring-1 ring-white/80">
+              <div class="flex items-center gap-3">
+                <span class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-emerald-500/15 text-xs font-extrabold text-emerald-700">03</span>
+                <h3 class="text-lg font-bold text-indigo-950">3. Micro-Circulation &amp; Oxygen Delivery</h3>
+              </div>
+              <p class="mt-2.5 text-sm leading-relaxed text-slate-700 sm:text-base">The formula also improves blood circulation to the eyes, ensuring that oxygen and nutrients reach the areas where they are needed most. This improved nutrition can help reduce eye fatigue, improve viewing comfort, and maintain eye health during everyday activities (such as prolonged screen use).</p>
+            </div>
+
+            <div data-step-card="4" class="glass-card-interactive cursor-pointer rounded-2xl bg-white/70 p-5 ring-1 ring-white/80">
+              <div class="flex items-center gap-3">
+                <span class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-amber-500/15 text-xs font-extrabold text-amber-700">04</span>
+                <h3 class="text-lg font-bold text-indigo-950">4. Synergistic Multi-Action Blend</h3>
+              </div>
+              <p class="mt-2.5 text-sm leading-relaxed text-slate-700 sm:text-base">The speciality of VisiFlora is its multi-action formula, which takes care of eye health in many ways simultaneously. Instead of relying on a single ingredient, it combines proven nutrients like lutein, zeaxanthin, bilberry extract, and essential vitamins. Together, these ingredients help maintain long-term eye health and clear vision.</p>
+            </div>
+          </div>
+
+          <div class="mt-5 space-y-3 rounded-2xl bg-indigo-950/[0.04] p-5 text-sm leading-relaxed text-slate-700 sm:text-base">
             <p>VisiFlora is highly beneficial for individuals concerned about digital eye strain, age-related vision changes, or maintaining eye health in today’s screen-centric world. Whether you spend hours at a computer, drive at night, or simply want to protect your eyes as you age, VisiFlora provides essential daily nutrition with ease.</p>
             <p>Its specially formulated blend helps filter harmful blue light, enhance retinal function, and boost antioxidant activity within the eyes. Consistent use can lead to greater visual comfort, reduced eye strain, and improved eye health over time.</p>
             <p>By nourishing the eyes from within and supporting the body's natural defense systems, VisiFlora goes far beyond solutions that offer only temporary relief. It provides comprehensive daily support, helping to maintain eye health, safeguard visual function, and ensure your eyes continue to perform at their best for years to come.</p>
@@ -665,9 +727,9 @@
     <!-- ================================================================
          5. THE SCIENCE BEHIND VISIFLORA
          ================================================================ -->
-    <section class="cv-section py-12 sm:py-16" aria-labelledby="science-heading">
+    <section class="cv-section py-5 sm:py-7" aria-labelledby="science-heading">
       <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div class="glass-dark relative overflow-hidden rounded-3xl p-7 text-slate-100 sm:p-10 lg:p-14">
+        <div class="glass-dark relative overflow-hidden rounded-3xl p-6 text-slate-100 sm:p-8 lg:p-10">
           <div class="ambient-orb -right-16 -top-16 h-64 w-64 bg-sky-500/25" aria-hidden="true"></div>
           <div class="relative z-10">
             <span class="inline-flex rounded-full bg-white/10 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-sky-300 ring-1 ring-white/15">Nutritional Research &amp; AREDS2 Context</span>
@@ -696,17 +758,17 @@
     <!-- ================================================================
          6. PREMIUM INGREDIENTS & RESEARCH
          ================================================================ -->
-    <section id="ingredients" class="cv-section py-12 sm:py-16" aria-labelledby="ingredients-heading">
+    <section id="ingredients" class="cv-section py-5 sm:py-7" aria-labelledby="ingredients-heading">
       <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div class="mx-auto max-w-3xl text-center">
           <span class="glass-pill inline-block rounded-full px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-indigo-800">22-in-1 Synergy</span>
-          <h2 id="ingredients-heading" class="mt-3 text-3xl font-extrabold text-indigo-950 sm:text-4xl">What Does Research Say About VisiFlora's Key Ingredients?</h2>
-          <p class="mt-4 text-base leading-relaxed text-slate-700">
+          <h2 id="ingredients-heading" class="mt-2.5 text-3xl font-extrabold text-indigo-950 sm:text-4xl">What Does Research Say About VisiFlora's Key Ingredients?</h2>
+          <p class="mt-3 text-base leading-relaxed text-slate-700">
             What makes VisiFlora such a powerful vision-support formula? The answer lies in its carefully selected blend of nutrients, antioxidants, and botanical extracts. Each ingredient is chosen for its unique ability to help protect the eyes, support visual function, and promote long-term eye health. Here's a closer look at some of the key ingredients in the formula:
           </p>
 
           <!-- Interactive Ingredient Filter Pills -->
-          <div class="mt-7 inline-flex flex-wrap justify-center gap-2 rounded-full bg-white/70 p-1.5 backdrop-blur-md ring-1 ring-white" role="group" aria-label="Filter key ingredients">
+          <div class="mt-5 inline-flex flex-wrap justify-center gap-2 rounded-full bg-white/75 p-1.5 backdrop-blur-md ring-1 ring-white" role="group" aria-label="Filter key ingredients">
             <button type="button" data-ingredient-filter="all" aria-pressed="true" class="rounded-full bg-indigo-900 px-4 py-2 text-xs font-bold text-white shadow-md transition sm:text-sm">All Key Nutrients</button>
             <button type="button" data-ingredient-filter="carotenoids" aria-pressed="false" class="rounded-full px-4 py-2 text-xs font-bold text-slate-700 transition hover:bg-white sm:text-sm">Carotenoids</button>
             <button type="button" data-ingredient-filter="vitamins" aria-pressed="false" class="rounded-full px-4 py-2 text-xs font-bold text-slate-700 transition hover:bg-white sm:text-sm">Vitamins &amp; Minerals</button>
@@ -714,7 +776,7 @@
           </div>
         </div>
 
-        <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           <article data-ingredient-category="carotenoids" class="glass-card glass-card-interactive p-6">
             <span class="rounded-full bg-amber-500/15 px-3 py-1 text-xs font-bold text-amber-800">Macular Carotenoid</span>
             <h3 class="mt-3 text-xl font-bold text-indigo-950">Lutein</h3>
@@ -783,7 +845,7 @@
         </div>
 
         <!-- AREDS2 Callout -->
-        <div class="glass-card-strong mt-8 p-6 sm:p-8">
+        <div class="glass-card-strong mt-6 p-6 sm:p-7">
           <div class="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
             <div class="space-y-2">
               <h3 class="text-xl font-bold text-indigo-950">Lutein &amp; Zeaxanthin — Clinical Context</h3>
@@ -802,17 +864,17 @@
     <!-- ================================================================
          7. HOW TO USE VISIFLORA & 60-DAY MONEY-BACK GUARANTEE
          ================================================================ -->
-    <section class="cv-section py-12 sm:py-16" aria-labelledby="how-to-use-heading">
-      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-12">
-        <div class="glass-card p-7 sm:p-10">
+    <section class="cv-section py-5 sm:py-7" aria-labelledby="how-to-use-heading">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-6">
+        <div class="glass-card p-6 sm:p-8">
           <h2 id="how-to-use-heading" class="text-3xl font-extrabold text-indigo-950 sm:text-4xl">How to Use VisiFlora</h2>
-          <div class="mt-6 grid gap-5 text-sm leading-relaxed text-slate-700 sm:text-base lg:grid-cols-2">
-            <div class="space-y-4">
+          <div class="mt-4 grid gap-5 text-sm leading-relaxed text-slate-700 sm:text-base lg:grid-cols-2">
+            <div class="space-y-3">
               <p>Using VisiFlora is simple and designed to fit easily into your daily health routine. For best results, take the recommended dose of VisiFlora each day with a glass of water, preferably alongside a meal to support optimal absorption of its nutrients.</p>
               <p>Swallow the capsule whole without crushing or chewing it. This helps ensure that the active ingredients are properly delivered and absorbed by the body, allowing the formula to work effectively in supporting eye health and visual function.</p>
               <p>VisiFlora is intended for consistent, daily use. Taking it at the same time each day can help maintain a steady supply of essential nutrients that support long-term vision wellness. Many users prefer incorporating it into their morning or evening routine for convenience and consistency.</p>
             </div>
-            <div class="space-y-4">
+            <div class="space-y-3">
               <p>For best outcomes, VisiFlora should be used regularly over time as part of a healthy lifestyle. While some individuals may notice improvements in visual comfort and reduced eye strain over time, the full benefits are best supported through continued use.</p>
               <p>It is also recommended to pair VisiFlora with healthy habits such as balanced nutrition, adequate hydration, proper sleep, and regular breaks from digital screens to further support overall eye health.</p>
               <p>VisiFlora is formulated for general wellness support and is not intended to diagnose, treat, or cure any medical condition. If you have existing health concerns, are pregnant, nursing, or taking medications, it is advisable to consult a healthcare professional before beginning use.</p>
@@ -822,29 +884,29 @@
         </div>
 
         <!-- 60-Day Money-Back Guarantee -->
-        <div class="glass-card-strong overflow-hidden p-7 sm:p-10 lg:p-12">
-          <div class="grid items-center gap-8 lg:grid-cols-12">
+        <div class="glass-card-strong overflow-hidden p-6 sm:p-8 lg:p-10">
+          <div class="grid items-center gap-6 lg:grid-cols-12">
             <div class="flex justify-center lg:col-span-4">
               <picture>
                 <source type="image/webp"
                         srcset="assets/images/guarantee-seal-480w.webp 480w, assets/images/guarantee-seal-800w.webp 800w"
-                        sizes="(max-width: 1024px) 220px, 280px">
+                        sizes="(max-width: 1024px) 220px, 260px">
                 <img src="assets/images/guarantee-seal-800w.jpg"
                      alt="100% Satisfaction 60-Day Money-Back Guarantee Seal"
-                     width="280"
-                     height="280"
+                     width="260"
+                     height="260"
                      loading="lazy"
-                     class="h-56 w-56 rounded-full object-contain shadow-lg sm:h-64 sm:w-64">
+                     class="h-48 w-48 rounded-full object-contain shadow-lg sm:h-56 sm:w-56">
               </picture>
             </div>
             <div class="lg:col-span-8">
               <h2 class="text-3xl font-extrabold text-indigo-950 sm:text-4xl">100% Satisfaction 60-Day Money Back Guarantee</h2>
-              <div class="mt-4 space-y-3 text-base leading-relaxed text-slate-700">
+              <div class="mt-3 space-y-2.5 text-base leading-relaxed text-slate-700">
                 <p>Your satisfaction is the top priority, and VisiFlora is backed by a full 60-day money-back guarantee for complete peace of mind. The creators are confident in the formula and believe you’ll experience noticeable support for your vision and overall eye health.</p>
                 <p>If, for any reason, you are not fully satisfied with your results, you are eligible for a full refund—no complicated conditions and no unnecessary questions.</p>
                 <p>If the product does not meet your expectations, simply return your order within 60 days of purchase to receive a full refund of your investment.</p>
               </div>
-              <div class="mt-6">
+              <div class="mt-5">
                 <a href="https://getvisiflora.com/welcome/?hopId=29762c75-be9d-42d8-9aab-0bbd2ebe45f7&extclid=0608"
                    data-checkout-link
                    class="btn-cta text-base">
@@ -860,62 +922,97 @@
     <!-- ================================================================
          8. WHICH EYE SYMPTOMS IS VISIFLORA DESIGNED TO SUPPORT? (BENEFITS)
          ================================================================ -->
-    <section id="benefits" class="cv-section py-12 sm:py-16" aria-labelledby="benefits-heading">
+    <section id="benefits" class="cv-section py-5 sm:py-7" aria-labelledby="benefits-heading">
       <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div class="mx-auto max-w-3xl text-center">
           <h2 id="benefits-heading" class="text-3xl font-extrabold text-indigo-950 sm:text-4xl">Which Eye Symptoms Is VisiFlora Designed to Support?</h2>
-          <p class="mt-4 text-base leading-relaxed text-slate-700">
+          <p class="mt-3 text-base leading-relaxed text-slate-700">
             VisiFlora is more than just an eye health supplement—it’s a comprehensive vision-support formula designed to protect, nourish, and maintain healthy eyesight in today’s fast-paced, screen-heavy world. Its advanced blend of antioxidants, carotenoids, vitamins, and botanical extracts works together to support long-term eye wellness from multiple angles.
           </p>
-          <p class="mt-3 text-base leading-relaxed text-slate-700">
+          <p class="mt-2.5 text-base leading-relaxed text-slate-700">
             Whether you're experiencing digital eye strain, age-related vision changes, or simply want to maintain strong and comfortable eyesight, VisiFlora provides daily support for clearer, healthier vision. VisiFlora is positioned as nutritional support for areas such as:
           </p>
+
+          <!-- Interactive Goal Matcher Pills -->
+          <div class="mt-5 inline-flex flex-wrap justify-center gap-2 rounded-full bg-white/75 p-1.5 backdrop-blur-md ring-1 ring-white" role="group" aria-label="Filter support areas by goal">
+            <button type="button" data-symptom-filter="all" aria-pressed="true" class="rounded-full bg-indigo-900 px-4 py-2 text-xs font-bold text-white shadow-md transition sm:text-sm">All Support Areas</button>
+            <button type="button" data-symptom-filter="screens" aria-pressed="false" class="rounded-full px-4 py-2 text-xs font-bold text-slate-700 transition hover:bg-white sm:text-sm">Screen &amp; Blue Light</button>
+            <button type="button" data-symptom-filter="clarity" aria-pressed="false" class="rounded-full px-4 py-2 text-xs font-bold text-slate-700 transition hover:bg-white sm:text-sm">Clarity &amp; Retina</button>
+            <button type="button" data-symptom-filter="aging" aria-pressed="false" class="rounded-full px-4 py-2 text-xs font-bold text-slate-700 transition hover:bg-white sm:text-sm">Long-Term &amp; Safety</button>
+          </div>
         </div>
 
-        <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          <article class="glass-card glass-card-interactive p-6">
-            <h3 class="text-lg font-bold text-indigo-950">Supports Clearer and Sharper Vision</h3>
-            <p class="mt-2 text-sm leading-relaxed text-slate-700">VisiFlora supplies essential nutrients like Lutein and Zeaxanthin that help maintain macular health and support visual clarity. These compounds assist in filtering harmful blue light and protecting delicate eye structures, helping you experience sharper and more focused vision.</p>
+        <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <article data-symptom-tags="clarity,screens" class="glass-card glass-card-interactive p-5">
+            <span class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-sky-500/15 text-sky-700" aria-hidden="true">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+            </span>
+            <h3 class="mt-3 text-lg font-bold text-indigo-950">Supports Clearer and Sharper Vision</h3>
+            <p class="mt-1.5 text-sm leading-relaxed text-slate-700">VisiFlora supplies essential nutrients like Lutein and Zeaxanthin that help maintain macular health and support visual clarity. These compounds assist in filtering harmful blue light and protecting delicate eye structures, helping you experience sharper and more focused vision.</p>
           </article>
 
-          <article class="glass-card glass-card-interactive p-6">
-            <h3 class="text-lg font-bold text-indigo-950">Screen-Heavy Lifestyles</h3>
-            <p class="mt-2 text-sm leading-relaxed text-slate-700">People who spend much of their day working on computers, tablets, or phones may be particularly interested in nutrients associated with eye wellness. VisiFlora helps combat this by supporting healthy blood flow and reducing oxidative stress, which may ease discomfort caused by prolonged screen exposure.</p>
+          <article data-symptom-tags="screens" class="glass-card glass-card-interactive p-5">
+            <span class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-indigo-500/15 text-indigo-700" aria-hidden="true">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            </span>
+            <h3 class="mt-3 text-lg font-bold text-indigo-950">Screen-Heavy Lifestyles</h3>
+            <p class="mt-1.5 text-sm leading-relaxed text-slate-700">People who spend much of their day working on computers, tablets, or phones may be particularly interested in nutrients associated with eye wellness. VisiFlora helps combat this by supporting healthy blood flow and reducing oxidative stress, which may ease discomfort caused by prolonged screen exposure.</p>
           </article>
 
-          <article class="glass-card glass-card-interactive p-6">
-            <h3 class="text-lg font-bold text-indigo-950">Provides Antioxidant Nutritional Eye Support</h3>
-            <p class="mt-2 text-sm leading-relaxed text-slate-700">Several ingredients in the formula have antioxidant properties and contribute to nutritional support against oxidative stress.</p>
+          <article data-symptom-tags="clarity,aging" class="glass-card glass-card-interactive p-5">
+            <span class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-emerald-500/15 text-emerald-700" aria-hidden="true">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l7 4v6c0 5-3.5 9-7 10-3.5-1-7-5-7-10V6l7-4Z"/></svg>
+            </span>
+            <h3 class="mt-3 text-lg font-bold text-indigo-950">Provides Antioxidant Nutritional Eye Support</h3>
+            <p class="mt-1.5 text-sm leading-relaxed text-slate-700">Several ingredients in the formula have antioxidant properties and contribute to nutritional support against oxidative stress.</p>
           </article>
 
-          <article class="glass-card glass-card-interactive p-6">
-            <h3 class="text-lg font-bold text-indigo-950">Enhance Healthy Retinal and Macular Function</h3>
-            <p class="mt-2 text-sm leading-relaxed text-slate-700">The retina and macula are essential for strong vision. VisiFlora provides targeted nutrients such as Vitamin A, Zinc, and Astaxanthin that help nourish these critical areas and support their normal function over time.</p>
+          <article data-symptom-tags="clarity" class="glass-card glass-card-interactive p-5">
+            <span class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-amber-500/15 text-amber-700" aria-hidden="true">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg>
+            </span>
+            <h3 class="mt-3 text-lg font-bold text-indigo-950">Enhance Healthy Retinal and Macular Function</h3>
+            <p class="mt-1.5 text-sm leading-relaxed text-slate-700">The retina and macula are essential for strong vision. VisiFlora provides targeted nutrients such as Vitamin A, Zinc, and Astaxanthin that help nourish these critical areas and support their normal function over time.</p>
           </article>
 
-          <article class="glass-card glass-card-interactive p-6">
-            <h3 class="text-lg font-bold text-indigo-950">Protects Against Blue Light and Oxidative Stress</h3>
-            <p class="mt-2 text-sm leading-relaxed text-slate-700">Modern lifestyles expose the eyes to constant blue light and environmental stressors. VisiFlora’s antioxidant-rich formula helps neutralize free radicals and supports the eyes’ natural defense system, reducing long-term damage risk.</p>
+          <article data-symptom-tags="screens" class="glass-card glass-card-interactive p-5">
+            <span class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-cyan-500/15 text-cyan-700" aria-hidden="true">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v3M12 18v3M4.22 4.22l2.12 2.12M17.66 17.66l2.12 2.12M3 12h3M18 12h3M4.22 19.78l2.12-2.12M17.66 6.34l2.12-2.12"/><circle cx="12" cy="12" r="4"/></svg>
+            </span>
+            <h3 class="mt-3 text-lg font-bold text-indigo-950">Protects Against Blue Light and Oxidative Stress</h3>
+            <p class="mt-1.5 text-sm leading-relaxed text-slate-700">Modern lifestyles expose the eyes to constant blue light and environmental stressors. VisiFlora’s antioxidant-rich formula helps neutralize free radicals and supports the eyes’ natural defense system, reducing long-term damage risk.</p>
           </article>
 
-          <article class="glass-card glass-card-interactive p-6">
-            <h3 class="text-lg font-bold text-indigo-950">Supports Better Visual Comfort and Focus</h3>
-            <p class="mt-2 text-sm leading-relaxed text-slate-700">By improving nutrient delivery and supporting eye circulation, VisiFlora helps maintain overall visual comfort. This may contribute to reduced dryness, irritation, and difficulty focusing during daily activities.</p>
+          <article data-symptom-tags="screens,clarity" class="glass-card glass-card-interactive p-5">
+            <span class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-teal-500/15 text-teal-700" aria-hidden="true">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+            </span>
+            <h3 class="mt-3 text-lg font-bold text-indigo-950">Supports Better Visual Comfort and Focus</h3>
+            <p class="mt-1.5 text-sm leading-relaxed text-slate-700">By improving nutrient delivery and supporting eye circulation, VisiFlora helps maintain overall visual comfort. This may contribute to reduced dryness, irritation, and difficulty focusing during daily activities.</p>
           </article>
 
-          <article class="glass-card glass-card-interactive p-6">
-            <h3 class="text-lg font-bold text-indigo-950">Encourages Long-Term Eye Health</h3>
-            <p class="mt-2 text-sm leading-relaxed text-slate-700">With consistent use, VisiFlora provides ongoing nutritional support that helps maintain healthy vision as you age. Its synergistic formula is designed to protect eye tissues and promote lasting visual wellness.</p>
+          <article data-symptom-tags="aging,clarity" class="glass-card glass-card-interactive p-5">
+            <span class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-purple-500/15 text-purple-700" aria-hidden="true">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20V10M18 20V4M6 20v-4"/></svg>
+            </span>
+            <h3 class="mt-3 text-lg font-bold text-indigo-950">Encourages Long-Term Eye Health</h3>
+            <p class="mt-1.5 text-sm leading-relaxed text-slate-700">With consistent use, VisiFlora provides ongoing nutritional support that helps maintain healthy vision as you age. Its synergistic formula is designed to protect eye tissues and promote lasting visual wellness.</p>
           </article>
 
-          <article class="glass-card glass-card-interactive p-6">
-            <h3 class="text-lg font-bold text-indigo-950">Complements a Healthy Lifestyle</h3>
-            <p class="mt-2 text-sm leading-relaxed text-slate-700">VisiFlora works best when combined with healthy habits such as balanced nutrition, proper hydration, screen breaks, and adequate sleep. Together, these habits can further enhance your overall eye health and visual performance.</p>
+          <article data-symptom-tags="aging" class="glass-card glass-card-interactive p-5">
+            <span class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-rose-500/15 text-rose-700" aria-hidden="true">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-4.35-9-9.5C1.5 7.5 4.5 4 8.5 4c2.1 0 3.5 1.2 3.5 1.2S13.4 4 15.5 4c4 0 7 3.5 5.5 7.5-2 5.15-9 9.5-9 9.5Z"/></svg>
+            </span>
+            <h3 class="mt-3 text-lg font-bold text-indigo-950">Complements a Healthy Lifestyle</h3>
+            <p class="mt-1.5 text-sm leading-relaxed text-slate-700">VisiFlora works best when combined with healthy habits such as balanced nutrition, proper hydration, screen breaks, and adequate sleep. Together, these habits can further enhance your overall eye health and visual performance.</p>
           </article>
 
-          <article class="glass-card glass-card-interactive p-6">
-            <h3 class="text-lg font-bold text-indigo-950">Safe, Natural, and Non-Habit Forming</h3>
-            <p class="mt-2 text-sm leading-relaxed text-slate-700">Formulated with carefully selected natural ingredients, VisiFlora is designed for safe daily use. It contains no harsh chemicals or addictive substances, making it suitable for long-term eye health support.</p>
+          <article data-symptom-tags="aging" class="glass-card glass-card-interactive p-5">
+            <span class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-emerald-500/15 text-emerald-700" aria-hidden="true">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+            </span>
+            <h3 class="mt-3 text-lg font-bold text-indigo-950">Safe, Natural, and Non-Habit Forming</h3>
+            <p class="mt-1.5 text-sm leading-relaxed text-slate-700">Formulated with carefully selected natural ingredients, VisiFlora is designed for safe daily use. It contains no harsh chemicals or addictive substances, making it suitable for long-term eye health support.</p>
           </article>
         </div>
       </div>
@@ -924,17 +1021,17 @@
     <!-- ================================================================
          9. WHAT FREE GUIDES COME WITH VISIFLORA? (3 DIGITAL BONUSES)
          ================================================================ -->
-    <section id="bonuses" class="cv-section py-12 sm:py-16" aria-labelledby="bonuses-heading">
+    <section id="bonuses" class="cv-section py-5 sm:py-7" aria-labelledby="bonuses-heading">
       <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div class="mx-auto max-w-3xl text-center">
           <span class="glass-pill inline-block rounded-full px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-emerald-800">Included With Qualifying Packages</span>
-          <h2 id="bonuses-heading" class="mt-3 text-3xl font-extrabold text-indigo-950 sm:text-4xl">What Free Guides Come With VisiFlora?</h2>
-          <p class="mt-4 text-base leading-relaxed text-slate-700">
+          <h2 id="bonuses-heading" class="mt-2.5 text-3xl font-extrabold text-indigo-950 sm:text-4xl">What Free Guides Come With VisiFlora?</h2>
+          <p class="mt-3 text-base leading-relaxed text-slate-700">
             When you choose a qualifying VisiFlora package, you'll receive three premium digital guides at no additional cost. These resources are designed to complement your vision-support journey and help you maximize your results through practical lifestyle strategies, eye-care techniques, and nutrition-focused guidance.
           </p>
         </div>
 
-        <div class="mt-10 grid gap-7 lg:grid-cols-3">
+        <div class="mt-6 grid gap-6 lg:grid-cols-3">
           <!-- Bonus 1 -->
           <article class="glass-card-strong flex flex-col p-6 sm:p-7">
             <div class="overflow-hidden rounded-2xl bg-slate-100/70">
@@ -1010,113 +1107,130 @@
     <!-- ================================================================
          10. HOW MUCH DOES VISIFLORA COST? (PRICING PACKAGES)
          ================================================================ -->
-    <section id="pricing" class="cv-section py-14 sm:py-20" aria-labelledby="pricing-heading">
+    <section id="pricing" class="cv-section py-6 sm:py-9" aria-labelledby="pricing-heading">
       <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div class="mx-auto max-w-2xl text-center">
           <span class="glass-pill inline-block rounded-full px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-indigo-800">Limited-Time Direct Savings</span>
-          <h2 id="pricing-heading" class="mt-3 text-3xl font-extrabold text-indigo-950 sm:text-4xl">How Much Does VisiFlora Cost?</h2>
+          <h2 id="pricing-heading" class="mt-2.5 text-3xl font-extrabold text-indigo-950 sm:text-4xl">How Much Does VisiFlora Cost?</h2>
         </div>
 
-        <div class="mt-12 grid items-stretch gap-7 lg:grid-cols-3">
+        <div class="mt-8 grid items-stretch gap-6 lg:grid-cols-3">
           <!-- STARTER: 2 Bottles -->
-          <article class="glass-card flex flex-col justify-between p-6 sm:p-8 text-center">
+          <article data-package-card="starter" class="glass-card glass-card-interactive flex flex-col justify-between p-6 text-center">
             <div>
               <div class="inline-block rounded-full bg-slate-200/80 px-4 py-1 text-xs font-extrabold uppercase tracking-widest text-slate-700">STARTER</div>
               <p class="mt-2 text-lg font-bold text-indigo-950">2 Bottles</p>
-              <div class="mt-4 overflow-hidden rounded-2xl bg-white/70 p-2">
+              <div class="mt-3 overflow-hidden rounded-2xl bg-white/75 p-2">
                 <picture>
                   <source type="image/webp" srcset="assets/images/visiflora-2-bottles-480w.webp 480w, assets/images/visiflora-2-bottles-800w.webp 800w" sizes="(max-width: 1024px) 90vw, 340px">
                   <img src="assets/images/visiflora-2-bottles-800w.jpg" alt="VisiFlora Starter Package 2 Bottles" width="800" height="597" loading="lazy" class="aspect-[4/3] w-full rounded-xl object-cover">
                 </picture>
               </div>
-              <div class="mt-5 flex items-baseline justify-center gap-2">
+              <div class="mt-4 flex items-baseline justify-center gap-2">
                 <span class="text-xl font-bold text-slate-400 line-through">$99</span>
                 <span class="font-display text-5xl font-extrabold text-emerald-600">$79</span>
                 <span class="text-sm font-semibold text-slate-600">per bottle</span>
               </div>
-              <p class="mt-3 text-sm font-medium text-slate-500">60-Day Supply</p>
+              <p class="mt-2 text-sm font-medium text-slate-500">60-Day Supply</p>
             </div>
-            <div class="mt-6 border-t border-slate-200/70 pt-5">
+            <div class="mt-5 border-t border-slate-200/70 pt-4">
               <p class="text-2xl font-extrabold text-indigo-950">Total: $158</p>
+              <button type="button" data-select-package="starter" aria-pressed="false" class="mt-3 w-full rounded-full bg-white/80 px-4 py-2 text-xs font-bold text-indigo-950 ring-1 ring-slate-300/70 transition hover:bg-white">Select This Pack</button>
               <a href="https://getvisiflora.com/welcome/?hopId=29762c75-be9d-42d8-9aab-0bbd2ebe45f7&extclid=0608"
                  data-checkout-link
-                 class="btn-cta mt-4 w-full justify-center text-base">
+                 class="btn-cta mt-2.5 w-full justify-center text-base">
                 Buy Now
               </a>
-              <p class="mt-3 text-sm font-semibold text-slate-700">+ small shipping fee</p>
+              <p class="mt-2.5 text-sm font-semibold text-slate-700">+ small shipping fee</p>
               <p class="mt-1 text-sm font-bold text-emerald-700">Savings: $40</p>
             </div>
           </article>
 
           <!-- ULTIMATE: 6 Bottles (BEST VALUE) -->
-          <article class="glass-card-strong relative flex flex-col justify-between p-6 sm:p-8 text-center ring-2 ring-indigo-600 shadow-2xl">
+          <article data-package-card="ultimate" class="glass-card-strong pkg-selected relative flex flex-col justify-between p-6 text-center ring-2 ring-indigo-600 shadow-2xl">
             <div class="absolute -top-4 left-1/2 -translate-x-1/2 rounded-full bg-gradient-to-r from-emerald-500 to-teal-500 px-5 py-1.5 text-xs font-extrabold uppercase tracking-widest text-white shadow-lg">
               BEST VALUE
             </div>
             <div>
               <div class="mt-2 inline-block rounded-full bg-indigo-950 px-4 py-1 text-xs font-extrabold uppercase tracking-widest text-white">ULTIMATE</div>
               <p class="mt-2 text-lg font-bold text-indigo-950">6 Bottles</p>
-              <div class="mt-4 overflow-hidden rounded-2xl bg-white/80 p-2">
+              <div class="mt-3 overflow-hidden rounded-2xl bg-white/85 p-2">
                 <picture>
                   <source type="image/webp" srcset="assets/images/visiflora-6-bottles-480w.webp 480w, assets/images/visiflora-6-bottles-800w.webp 800w" sizes="(max-width: 1024px) 90vw, 340px">
                   <img src="assets/images/visiflora-6-bottles-800w.jpg" alt="VisiFlora Ultimate Package 6 Bottles" width="800" height="597" loading="lazy" class="aspect-[4/3] w-full rounded-xl object-cover">
                 </picture>
               </div>
-              <div class="mt-5 flex items-baseline justify-center gap-2">
+              <div class="mt-4 flex items-baseline justify-center gap-2">
                 <span class="text-xl font-bold text-slate-400 line-through">$99</span>
                 <span class="font-display text-5xl font-extrabold text-emerald-600">$49</span>
                 <span class="text-sm font-semibold text-slate-600">per bottle</span>
               </div>
-              <p class="mt-3 inline-block rounded-full bg-indigo-950/10 px-3.5 py-1 text-xs font-extrabold uppercase tracking-wider text-indigo-900">+ 3 FREE EBOOKS</p>
+              <p class="mt-2 inline-block rounded-full bg-indigo-950/10 px-3.5 py-1 text-xs font-extrabold uppercase tracking-wider text-indigo-900">+ 3 FREE EBOOKS</p>
             </div>
-            <div class="mt-6 border-t border-slate-200/70 pt-5">
+            <div class="mt-5 border-t border-slate-200/70 pt-4">
               <p class="text-2xl font-extrabold text-indigo-950">Total: $294</p>
+              <button type="button" data-select-package="ultimate" aria-pressed="true" class="mt-3 w-full rounded-full bg-emerald-600 px-4 py-2 text-xs font-bold text-white ring-1 ring-emerald-500/40 transition">Selected Package ✓</button>
               <a href="https://getvisiflora.com/welcome/?hopId=29762c75-be9d-42d8-9aab-0bbd2ebe45f7&extclid=0608"
                  data-checkout-link
-                 class="btn-cta mt-4 w-full justify-center text-base">
+                 class="btn-cta mt-2.5 w-full justify-center text-base">
                 Buy Now
               </a>
-              <p class="mt-3 text-sm font-bold text-indigo-950">+ Free US Shipping</p>
+              <p class="mt-2.5 text-sm font-bold text-indigo-950">+ Free US Shipping</p>
               <p class="mt-1 text-sm font-extrabold text-emerald-700">Savings: $434</p>
             </div>
           </article>
 
           <!-- ADVANCED: 3 Bottles (MOST POPULAR) -->
-          <article class="glass-card relative flex flex-col justify-between p-6 sm:p-8 text-center ring-1 ring-amber-400/70">
+          <article data-package-card="advanced" class="glass-card glass-card-interactive relative flex flex-col justify-between p-6 text-center ring-1 ring-amber-400/70">
             <div class="absolute -top-4 left-1/2 -translate-x-1/2 rounded-full bg-gradient-to-r from-amber-500 to-orange-500 px-5 py-1.5 text-xs font-extrabold uppercase tracking-widest text-white shadow-md">
               MOST POPULAR
             </div>
             <div>
               <div class="mt-2 inline-block rounded-full bg-indigo-900/10 px-4 py-1 text-xs font-extrabold uppercase tracking-widest text-indigo-900">ADVANCED</div>
               <p class="mt-2 text-lg font-bold text-indigo-950">3 Bottles</p>
-              <div class="mt-4 overflow-hidden rounded-2xl bg-white/70 p-2">
+              <div class="mt-3 overflow-hidden rounded-2xl bg-white/75 p-2">
                 <picture>
                   <source type="image/webp" srcset="assets/images/visiflora-3-bottles-480w.webp 480w, assets/images/visiflora-3-bottles-800w.webp 800w" sizes="(max-width: 1024px) 90vw, 340px">
                   <img src="assets/images/visiflora-3-bottles-800w.jpg" alt="VisiFlora Advanced Package 3 Bottles" width="800" height="597" loading="lazy" class="aspect-[4/3] w-full rounded-xl object-cover">
                 </picture>
               </div>
-              <div class="mt-5 flex items-baseline justify-center gap-2">
+              <div class="mt-4 flex items-baseline justify-center gap-2">
                 <span class="text-xl font-bold text-slate-400 line-through">$99</span>
                 <span class="font-display text-5xl font-extrabold text-emerald-600">$59</span>
                 <span class="text-sm font-semibold text-slate-600">per bottle</span>
               </div>
-              <p class="mt-3 inline-block rounded-full bg-indigo-950/10 px-3.5 py-1 text-xs font-extrabold uppercase tracking-wider text-indigo-900">+ 3 FREE EBOOKS</p>
+              <p class="mt-2 inline-block rounded-full bg-indigo-950/10 px-3.5 py-1 text-xs font-extrabold uppercase tracking-wider text-indigo-900">+ 3 FREE EBOOKS</p>
             </div>
-            <div class="mt-6 border-t border-slate-200/70 pt-5">
+            <div class="mt-5 border-t border-slate-200/70 pt-4">
               <p class="text-2xl font-extrabold text-indigo-950">Total: $177</p>
+              <button type="button" data-select-package="advanced" aria-pressed="false" class="mt-3 w-full rounded-full bg-white/80 px-4 py-2 text-xs font-bold text-indigo-950 ring-1 ring-slate-300/70 transition hover:bg-white">Select This Pack</button>
               <a href="https://getvisiflora.com/welcome/?hopId=29762c75-be9d-42d8-9aab-0bbd2ebe45f7&extclid=0608"
                  data-checkout-link
-                 class="btn-cta mt-4 w-full justify-center text-base">
+                 class="btn-cta mt-2.5 w-full justify-center text-base">
                 Buy Now
               </a>
-              <p class="mt-3 text-sm font-bold text-indigo-950">+ Free US Shipping</p>
+              <p class="mt-2.5 text-sm font-bold text-indigo-950">+ Free US Shipping</p>
               <p class="mt-1 text-sm font-extrabold text-emerald-700">Savings: $302</p>
             </div>
           </article>
         </div>
 
+        <!-- Live Interactive Selected Package Bar -->
+        <div class="glass-card-strong mt-6 flex flex-col items-center justify-between gap-4 px-6 py-4 sm:flex-row">
+          <div class="text-center sm:text-left">
+            <p class="text-xs font-bold uppercase tracking-wider text-emerald-700">Your Selected Package</p>
+            <p id="selected-pkg-title" class="font-display text-lg font-extrabold text-indigo-950">Ultimate — 6 Bottles (Best Value · 180-Day Supply)</p>
+            <p id="selected-pkg-detail" class="text-sm font-medium text-slate-600">$49 / bottle · Total: $294 · Free US Shipping + 3 Free eBooks · Save $434</p>
+          </div>
+          <a href="https://getvisiflora.com/welcome/?hopId=29762c75-be9d-42d8-9aab-0bbd2ebe45f7&extclid=0608"
+             data-checkout-link
+             class="btn-cta shrink-0 text-sm sm:text-base">
+            Proceed to Secure Checkout
+          </a>
+        </div>
+
         <!-- Bing & Copilot Structured Package Comparison Table -->
-        <div class="mt-12 glass-card-strong p-5 sm:p-8">
+        <div class="mt-6 glass-card-strong p-5 sm:p-7">
           <div tabindex="0" role="region" aria-labelledby="pkg-table-caption" class="table-wrapper">
             <table class="vf-compare-table text-sm text-slate-700">
               <caption id="pkg-table-caption" class="mb-4 text-left font-display text-lg font-extrabold text-indigo-950">
@@ -1171,14 +1285,14 @@
     <!-- ================================================================
          11. VISIFLORA QUESTIONS ANSWERED (EXCLUSIVE ACCORDION FAQ)
          ================================================================ -->
-    <section id="faqs" class="cv-section py-12 sm:py-16" aria-labelledby="faq-heading">
+    <section id="faqs" class="cv-section py-5 sm:py-7" aria-labelledby="faq-heading">
       <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
         <div class="text-center">
           <span class="glass-pill inline-block rounded-full px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-indigo-800">Everything You Need to Know</span>
-          <h2 id="faq-heading" class="mt-3 text-3xl font-extrabold text-indigo-950 sm:text-4xl">VisiFlora Questions Answered</h2>
+          <h2 id="faq-heading" class="mt-2.5 text-3xl font-extrabold text-indigo-950 sm:text-4xl">VisiFlora Questions Answered</h2>
         </div>
 
-        <div class="mt-9 space-y-4">
+        <div class="mt-6 space-y-3">
           <details name="visiflora-faq" class="faq-item glass-card px-6 py-2" open>
             <summary class="flex items-center justify-between gap-4 py-3 text-left text-base font-bold text-indigo-950 sm:text-lg">
               <span>What is VisiFlora?</span>
@@ -1237,29 +1351,29 @@
     <!-- ================================================================
          12. READY TO TRY, PAYMENT SECURITY & FINAL DISCOUNT CTA
          ================================================================ -->
-    <section class="cv-section py-12 sm:py-16" aria-labelledby="checkout-info-heading">
-      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-10">
+    <section class="cv-section py-5 sm:py-7" aria-labelledby="checkout-info-heading">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-6">
         <!-- Ready to Try + Security & Refund Policy -->
-        <div class="glass-card-strong p-7 sm:p-10 lg:p-12">
+        <div class="glass-card-strong p-6 sm:p-8 lg:p-10">
           <div class="mx-auto max-w-3xl text-center">
             <h2 id="checkout-info-heading" class="text-3xl font-extrabold text-indigo-950 sm:text-4xl">Ready to Try VisiFlora for Your Eyes?</h2>
-            <p class="mt-4 text-base leading-relaxed text-slate-700">Once you click the “Order Now” button, you’ll be redirected to a secure checkout page. From there, simply provide your shipping information, select the package that suits you best, and complete your purchase safely.</p>
-            <p class="mt-3 text-base leading-relaxed text-slate-700">After your order is confirmed, it will be processed right away and dispatched to your address without delay. The entire process is designed to be smooth, secure, and convenient, making it easy for you to get started in just a few simple steps.</p>
+            <p class="mt-3 text-base leading-relaxed text-slate-700">Once you click the “Order Now” button, you’ll be redirected to a secure checkout page. From there, simply provide your shipping information, select the package that suits you best, and complete your purchase safely.</p>
+            <p class="mt-2.5 text-base leading-relaxed text-slate-700">After your order is confirmed, it will be processed right away and dispatched to your address without delay. The entire process is designed to be smooth, secure, and convenient, making it easy for you to get started in just a few simple steps.</p>
           </div>
 
-          <div class="mt-10 grid gap-6 md:grid-cols-2">
-            <div class="rounded-2xl bg-white/75 p-6 ring-1 ring-slate-200/70">
+          <div class="mt-6 grid gap-5 md:grid-cols-2">
+            <div class="rounded-2xl bg-white/75 p-5 ring-1 ring-slate-200/70">
               <h3 class="text-xl font-bold text-indigo-950">Is My Credit Card Information Safe?</h3>
-              <div class="mt-3 space-y-3 text-sm leading-relaxed text-slate-700 sm:text-base">
+              <div class="mt-2.5 space-y-2.5 text-sm leading-relaxed text-slate-700 sm:text-base">
                 <p>You can shop with confidence knowing that your payment information is handled with the highest level of security. Advanced encryption and protective systems are used to help keep your personal and financial details safe throughout the entire checkout process.</p>
                 <p>Your privacy is treated as a top priority, and all data is managed in accordance with strict security and privacy standards to ensure confidentiality at every step.</p>
                 <p>Once your transaction is successfully completed, your sensitive payment details are not stored, helping to further protect your information. This approach is designed to give you a safe, secure, and worry-free shopping experience from start to finish.</p>
               </div>
             </div>
 
-            <div class="rounded-2xl bg-white/75 p-6 ring-1 ring-slate-200/70">
+            <div class="rounded-2xl bg-white/75 p-5 ring-1 ring-slate-200/70">
               <h3 class="text-xl font-bold text-indigo-950">Refund Policy:</h3>
-              <div class="mt-3 space-y-3 text-sm leading-relaxed text-slate-700 sm:text-base">
+              <div class="mt-2.5 space-y-2.5 text-sm leading-relaxed text-slate-700 sm:text-base">
                 <p>Your satisfaction is our top priority. If for any reason you are not completely happy with your purchase, you have up to 60 days to request a refund.</p>
                 <p>We aim to make the process simple and hassle-free, ensuring your concerns are handled quickly and fairly. Our goal is to provide a positive experience from start to finish, with full support whenever you need it.</p>
                 <p>You can order with confidence knowing that your purchase is protected by a customer-friendly refund policy designed with your satisfaction in mind.</p>
@@ -1269,19 +1383,19 @@
         </div>
 
         <!-- Final Offer Banner -->
-        <div class="glass-dark relative overflow-hidden rounded-3xl p-8 text-center text-white sm:p-12">
+        <div class="glass-dark relative overflow-hidden rounded-3xl p-6 text-center text-white sm:p-10">
           <div class="ambient-orb -left-20 top-0 h-72 w-72 bg-sky-500/20" aria-hidden="true"></div>
           <div class="relative z-10 mx-auto max-w-3xl">
             <h2 class="text-3xl font-extrabold sm:text-4xl">Order Your Discounted VisiFlora Bottle Now!</h2>
-            <div class="mx-auto mt-6 max-w-md overflow-hidden rounded-2xl bg-white/95 p-3 shadow-2xl">
+            <div class="mx-auto mt-5 max-w-sm overflow-hidden rounded-2xl bg-white/95 p-2.5 shadow-2xl">
               <picture>
-                <source type="image/webp" srcset="assets/images/visiflora-6-bottles-480w.webp 480w, assets/images/visiflora-6-bottles-800w.webp 800w" sizes="(max-width: 640px) 90vw, 420px">
+                <source type="image/webp" srcset="assets/images/visiflora-6-bottles-480w.webp 480w, assets/images/visiflora-6-bottles-800w.webp 800w" sizes="(max-width: 640px) 90vw, 380px">
                 <img src="assets/images/visiflora-6-bottles-800w.jpg" alt="VisiFlora 6 bottles discounted package" width="800" height="597" loading="lazy" class="aspect-[4/3] w-full rounded-xl object-cover">
               </picture>
             </div>
-            <p class="mt-6 text-lg font-semibold text-slate-300 line-through">Regular Price: $99/Per Bottle</p>
+            <p class="mt-5 text-lg font-semibold text-slate-300 line-through">Regular Price: $99/Per Bottle</p>
             <p class="mt-1 font-display text-3xl font-extrabold text-amber-300 sm:text-4xl">Today's Price: $49/per bottle</p>
-            <div class="mt-7">
+            <div class="mt-5">
               <a href="https://getvisiflora.com/welcome/?hopId=29762c75-be9d-42d8-9aab-0bbd2ebe45f7&extclid=0608"
                  data-checkout-link
                  class="btn-cta text-base sm:text-lg">
@@ -1296,7 +1410,7 @@
     <!-- ================================================================
          13. FDA COMPLIANCE & CLICKBANK NOTICE
          ================================================================ -->
-    <section class="cv-section py-10" aria-labelledby="fda-heading">
+    <section class="cv-section py-5 sm:py-6" aria-labelledby="fda-heading">
       <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div class="glass-card p-6 sm:p-8 text-xs leading-relaxed text-slate-600 sm:text-sm">
           <h2 id="fda-heading" class="text-base font-bold text-indigo-950">FDA Compliance</h2>
